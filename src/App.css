@@ -1,0 +1,11 @@
+/*  Smooth movement in the system */
+html {
+    scroll-behavior: smooth;
+    -webkit-scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    scroll-behavior: smooth;
+    -webkit-scroll-behavior: smooth;
+}
